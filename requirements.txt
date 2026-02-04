@@ -1,0 +1,12 @@
+fastapi
+pydantic[email]
+sqlalchemy
+uvicorn
+langchain
+langgraph
+langchain-community
+langchain-google-genai
+langchain-groq
+langchain-openai
+python-dotenv
+ipykernel
