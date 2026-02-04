@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+multi-stack_venv/
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & temp
+*.log
+*~
+.DS_Store
